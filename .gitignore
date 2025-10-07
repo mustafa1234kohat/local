@@ -1,0 +1,28 @@
+# Laravel specific
+/vendor/
+/node_modules/
+/public/storage
+/storage/*.key
+.env
+.env.*
+/bootstrap/cache/*.php
+.phpunit.result.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs and dumps
+/storage/logs/*.log
+*.sql
+*.sqlite
+
+# Composer & NPM files (lock optional)
+composer.lock
+package-lock.json
