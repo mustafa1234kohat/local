@@ -35,15 +35,18 @@
         </div>
       </div> -->
       <div>
-        <HeroSection @nextImage="nextImage" />
+        <HeroSection  />
       </div>
+      <AboutSection />
     </div>
+    
   </div>
 </template>
 
 <script setup>
 import Header from "./components/Header.vue";
 import EmployeeCard from "./components/EmployeeCard.vue";
+import AboutSection from "./components/AboutSection.vue";
 
 import Menus from "./components/Nav.vue";
 

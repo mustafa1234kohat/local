@@ -43,6 +43,7 @@
         </button>
         <button
           class="w-8 h-8 rounded-full bg-gray-700 shadow shadow-white absolute top-[40%] right-0 hover:bg-yellow-600"
+        @nextImage="nextImage" 
         >
           <i class="fa-solid fa-arrow-right"></i>
         </button>
@@ -65,9 +66,9 @@
       </div>
       <div
         class="absolute bottom-30 left-[18%] rounded-full bg-yellow-600 w-20 h-20 z-40 flex justify-center items-center cursor-pointer"
-        @click="$emit('nextImage')"
+        
       >
-        <i class="fa-solid fa-play text-[26px]" @click="$emit('nextImage')"></i>
+        <i class="fa-solid fa-play text-[26px]" ></i>
       </div>
     </div>
   </div>
@@ -79,6 +80,10 @@ export default {
   data() {
     return {};
   },
-  methods: {},
+  methods: {
+    nextImage() {
+      console.log("next image");
+    },
+  },
 };
 </script>
